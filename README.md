@@ -16,6 +16,8 @@ To ensure consistency, parameters such as rainfall, humidity, or terrain will no
 
     > Malcolm P. North, Jens T. Stevens, David F. Greene, Michelle Coppoletta, Eric E. Knapp, Andrew M. Latimer, Christina M. Restaino, Ryan E. Tompkins, Kevin R. Welch, Rob A. York, Derek J.N. Young, Jodi N. Axelson, Tom N. Buckley, Becky L. Estes, Rachel N. Hager, Jonathan W. Long, Marc D. Meyer, Steven M. Ostoja, Hugh D. Safford, Kristen L. Shive, Carmen L. Tubbesing, Heather Vice, Dana Walsh, Chhaya M. Werner, Peter Wyrsch, Tamm Review: Reforestation for resilience in dry western U.S. forests, Forest Ecology and Management, Volume 432, 2019, Pages 209-224, ISSN 0378-1127, https://doi.org/10.1016/j.foreco.2018.09.007.
 
+    > Garcia-Gonzalo, J., Zubizarreta-Gerendiain, A., Ricardo, A., Marques, S., Botequim, B., Borges, J. G., Oliveira, M. M., Tomé, M., & Pereira, J. M. C. (2012). Modelling wildfire risk in pure and mixed forest stands in Portugal. Allgemeine Forst- und Jagdzeitung, 183(11/12), 238–248.
+
 ## Contributions
 
 Erik did it all
